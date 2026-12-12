@@ -1,0 +1,5 @@
+Hola mundo desde el archivo
+Este es un ejemplo de lectura de archivos en Java
+1234567890Hola mundo desde el archivo
+Este es un ejemplo de lectura de archivos en Java
+1234567890

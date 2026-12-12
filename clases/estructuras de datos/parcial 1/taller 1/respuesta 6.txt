@@ -1,0 +1,4 @@
+o(1) y o(n): una lista se puede acceder por indice y de por si es una operacion bastante rapida no se necesita ningun truco ni mucha memoria para acceder  a un elemento
+(para crear la lista si), por eso su complejidad es o(1), pero encontrar un elemento en una lista desordenada ya depende del elemento o el enfoque que queramos usar,
+si usamos el comun for haremos cada comparacion hasta llegar al elemento, complejidad mejor caso o(1) el elemento se encuentra al principio, complejidad media y 
+final o(n) el elemento tiene que hacer una cierta cantidad de operaciones para acabar, y en el peor caso las hace todas

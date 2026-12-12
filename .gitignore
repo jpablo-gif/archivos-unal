@@ -1,0 +1,14 @@
+
+# MATLAB
+*.exe
+*.dll
+_temp_matlab_R2026b_Win*ows/
+
+# PDFs demasiado grandes
+ED*S/265259896-Ecuaciones-Diferencial*s-7-Ed*cion-Con-Valores-en-La-Frontera-De*is-Zill.pdf
+inferencia/2026_Libros*Inferencia/Libro_InferenciaEstatis*ica_Casella_Berger_Portugu
+*.exe
+*.dll
+ 
+clases/inferencia/2026_Libros_Inferencia/Libro_InferenciaEstatistica_Casella_Berger_Portugues.pdf
+clases/EDOS/265259896-Ecuaciones-Diferenciales-7-Edicion-Con-Valores-en-La-Frontera-Denis-Zill.pdf

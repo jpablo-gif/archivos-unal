@@ -1,0 +1,113 @@
+=========================================
+  MINI TUTORIAL DE COMPILACIÓN
+  LA FÁBRICA DE SILLAS
+=========================================
+
+=========================================
+PASO 1: ABRIR LA TERMINAL
+=========================================
+
+Windows:
+- Presiona Windows + R
+- Escribe "cmd" y Enter
+- O usa Git Bash
+
+=========================================
+PASO 2: UBICARSE EN LA CARPETA
+=========================================
+
+cd "raíz del proyecto"
+
+=========================================
+PASO 3: COMPILAR
+=========================================
+
+# Compilar todos los archivos .java
+javac -encoding UTF-8 *.java
+
+# Si hay error, compilar uno por uno
+javac Silla.java
+javac Removible.java
+javac Presidencial.java
+javac Gerencial.java
+javac Secretarial.java
+javac Tandem.java
+javac Ruedas.java
+javac Masajeadora.java
+javac CatalogoSillas.java
+javac Runner.java
+
+=========================================
+PASO 4: EJECUTAR
+=========================================
+
+java Runner
+
+=========================================
+PASO 5: VERIFICAR ARCHIVO DE DATOS
+=========================================
+
+# Ver si existe sillas.txt
+ls -la sillas.txt
+
+# Si no existe, crearlo
+echo "Monk, Gerencial, 310000, 4.8" > sillas.txt
+echo "Osaka, Gerencial, 300000, 4.4" >> sillas.txt
+echo "Zart, Presidencial, 400000, 3.5, si" >> sillas.txt
+echo "Delphi, Secretarial, 185000, 2.8" >> sillas.txt
+echo "Lion, Presidencial, 560000, 4.3, no" >> sillas.txt
+echo "Slim, Secretarial, 195000, 4.6" >> sillas.txt
+echo "Tokio, Presidencial, 555000, 3.2, si" >> sillas.txt
+
+=========================================
+COMANDOS RÁPIDOS
+=========================================
+
+Compilar todo:
+javac -encoding UTF-8 *.java
+
+Ejecutar:
+java Runner
+
+Compilar y ejecutar en una línea:
+javac -encoding UTF-8 *.java && java Runner
+
+=========================================
+SOLUCIÓN DE ERRORES COMUNES
+=========================================
+
+Error: "cannot find symbol"
+Solución: Compila Silla.java primero
+
+Error: "no se econtro :sillas.txt"
+Solución: Crea el archivo sillas.txt en la misma carpeta
+
+Error: "ClassNotFoundException"
+Solución: Ejecuta desde la misma carpeta donde compilaste
+
+Error: "encoding UTF-8"
+Solución: Usa -encoding UTF-8 o guarda archivos en ANSI
+
+=========================================
+ESTRUCTURA DE CARPETAS CORRECTA
+=========================================
+
+La Fábrica de Sillas/
+├── CatalogoSillas.java
+├── Gerencial.java
+├── Masajeadora.java
+├── Presidencial.java
+├── Removible.java
+├── Ruedas.java
+├── Runner.java
+├── Secretarial.java
+├── Silla.java
+├── Tandem.java
+├── sillas.txt
+└── (archivos .class generados)
+
+=========================================
+¡LISTO!
+=========================================
+
+El programa debería funcionar correctamente.
